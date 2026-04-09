@@ -1,0 +1,18 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fb;
+  color: #333;
+}
+
+/* Smooth rendering */
+html {
+  scroll-behavior: smooth;
+}
